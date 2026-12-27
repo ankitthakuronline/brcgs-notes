@@ -1669,5 +1669,13 @@ document.addEventListener("keydown",function(e){
 $("#heroStart").addEventListener("click",function(){showPanel(0,true)});
 $("#heroQuiz").addEventListener("click",function(){showPanel(10,true)});
 </script>
+<script>
+(function(){try{
+  if(location.hostname!=="ankitthakuronline.github.io")return;
+  if(sessionStorage.getItem("brcgs_notes_counted"))return;
+  sessionStorage.setItem("brcgs_notes_counted","1");
+  fetch("https://abacus.jasoncameron.dev/hit/ankitthakuronline-github-io/brcgs-notes-views",{mode:"cors",cache:"no-store"}).catch(function(){});
+}catch(e){}})();
+</script>
 </body>
 </html>
